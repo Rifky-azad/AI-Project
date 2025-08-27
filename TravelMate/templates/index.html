@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI</title>
+    <!--<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css')}}" />-->
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <section class="chat-area">
+            <header>
+                <img src="/static/TravelMate_logo.jpg" alt="">
+                <div class="details">
+                    <span>Trave Mate</span>
+                    <p style="font-size: 12px; opacity: 85%;">Active Now</p>
+                </div>
+            </header>
+            <div class="chat-box">
+                <div class="chat incoming">
+                    <img src="/static/TravelMate_logo.jpg" alt="">
+                    <div class="details">
+                        <p class="botText">Hi I'm Travel Mate! <br>Your Smart travel advisor!</p>
+                    </div>
+                </div>
+            </div>
+            <form id="typing-area" class="typing-area">
+                <input id="msg" type="text" name="msg" placeholder="Type a message here..." class="form-control">
+                <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </section>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $("#typing-area").on("submit", function(event) {
+                event.preventDefault();
+
+                var rawText = $("#msg").val();
+                if (rawText.trim() === "") return; // Prevent sending empty messages
+
+                var userHtml = '<div class="chat outgoing"><div class="details"><p>' + rawText + '</p></div></div>';
+                $("#msg").val("");
+                $(".chat-box").append(userHtml);
+                $(".chat-box").scrollTop($(".chat-box")[0].scrollHeight);
+
+                $.ajax({
+                    data: {
+                        msg: rawText,
+                    },
+                    type: "POST",
+                    url: "/get",
+                }).done(function(data) {
+                    var botHtml = '<div class="chat incoming"><img src="/static/TravelMate_logo.jpg" alt=""><div class="details"><p>' + data + '</p></div></div>';
+                    $(".chat-box").append(botHtml);
+                    $(".chat-box").scrollTop($(".chat-box")[0].scrollHeight);
+                }).fail(function() {
+                    console.log("AJAX request failed.");
+                });
+            });
+        });
+    </script>
+</body>
+</html>

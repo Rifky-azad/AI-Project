@@ -1,0 +1,216 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi there",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "How are you?",
+        "What's up?"
+      ],
+      "responses": [
+        "Hello! How can I assist you with your travel plans?",
+        "Hi! Ready to explore the world?",
+        "Hey! Let's plan your next adventure.",
+        "Greetings! Need help with your travel itinerary?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Catch you later",
+        "Take care",
+        "Thanks, bye"
+      ],
+      "responses": [
+        "Goodbye! Safe travels and have a wonderful journey.",
+        "See you next time! Let me know if you need more help.",
+        "Take care! Hope your trip goes smoothly.",
+        "Bye! Wishing you amazing adventures ahead."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot",
+        "Much appreciated",
+        "I appreciate it",
+        "You're helpful"
+      ],
+      "responses": [
+        "You're welcome! Let me know if you need anything else.",
+        "Glad I could help! Safe travels.",
+        "Always happy to assist! Enjoy your trip."
+      ]
+    },
+    {
+      "tag": "find_flights",
+      "patterns": [
+        "Can you show flights from New York to London?",
+        "I need a flight from Paris to Tokyo.",
+        "Find flights from Tokyo to Bali.",
+        "What flights are available from {origin} to {destination}?"
+      ],
+      "responses": [
+        "Let me check flights from {origin} to {destination} for you.",
+        "Fetching flight details for {origin} to {destination}."
+      ]
+    },
+    {
+      "tag": "find_hotels",
+      "patterns": [
+          "Find me a hotel in London",
+          "What is the best hotel in Bali", 
+          "Where can i stay in Tokyo?",
+          "Can you find me a hotel in {city}"
+      ],
+      "responses": [
+          "Here are the hotel options in {city}.",
+          "Fetching hotel details for {city}."
+      ]
+    },
+    {
+      "tag": "weather_details",
+      "patterns": [
+        "Find the weather in London",
+        "What is the weather in Bali", 
+        "Can you tell me the weather in Tokyo?",
+        "Tell me about the weather in {city}."
+      ],
+      "responses": [
+        "Let me check the weather in {city}.",
+        "Fetching weather details for {city}."
+      ]
+    },            
+    {
+      "tag": "travel_tips",
+      "patterns": [
+        "What should I know before traveling?",
+        "Any general travel tips?",
+        "Give me some tips for traveling."
+      ],
+      "responses": [
+        "Always carry a copy of your passport, pack weather-appropriate clothes, and research local customs."
+      ]
+    },
+    {
+      "tag": "safety_advice",
+      "patterns": [
+        "Is it safe to travel?",
+        "What are some safety tips for traveling?",
+        "Are there safety concerns while traveling?"
+      ],
+      "responses": [
+        "Always be aware of your surroundings, avoid isolated areas at night, and keep your belongings secure."
+      ]
+    },
+    {
+      "tag": "food_specifications_london",
+      "patterns": [
+        "What food is famous in London?",
+        "Tell me about food in London.",
+        "What are the local dishes in London?"
+      ],
+      "responses": [
+        "London is known for fish and chips, roast dinners, and afternoon tea."
+      ]
+    },
+    {
+      "tag": "food_specifications_tokyo",
+      "patterns": [
+        "What food is famous in Tokyo?",
+        "Tell me about food in Tokyo.",
+        "What are the local dishes in Tokyo?"
+      ],
+      "responses": [
+        "Tokyo is famous for sushi, ramen, and tempura."
+      ]
+    },
+    {
+      "tag": "food_specifications_bali",
+      "patterns": [
+        "What food is famous in Bali?",
+        "Tell me about food in Bali.",
+        "What are the local dishes in Bali?"
+      ],
+      "responses": [
+        "Bali is known for nasi goreng, satay, and babi guling."
+      ]
+    },
+    {
+      "tag": "entertainment_activities_london",
+      "patterns": [
+        "What entertainment is available in London?",
+        "Tell me about activities in London.",
+        "What can I do for fun in London?"
+      ],
+      "responses": [
+        "In London, you can watch West End musicals, visit museums, and explore vibrant nightlife."
+      ]
+    },
+    {
+      "tag": "entertainment_activities_tokyo",
+      "patterns": [
+        "What entertainment is available in Tokyo?",
+        "Tell me about activities in Tokyo.",
+        "What can I do for fun in Tokyo?"
+      ],
+      "responses": [
+        "Tokyo offers karaoke bars, gaming arcades, and sumo wrestling matches."
+      ]
+    },
+    {
+      "tag": "entertainment_activities_bali",
+      "patterns": [
+          "What fun activities are available in Bali?",
+          "Tell me about entertainment in Bali.",
+          "What can I do for fun in Bali?",
+          "What activities are there in Bali?"
+      ],
+      "responses": [
+          "In Bali, you can attend beach parties, enjoy traditional dance performances, and try water sports."
+      ]
+    },
+    {
+      "tag": "travel_budget_london",
+      "patterns": [
+        "How much would a trip to London cost?",
+        "What’s the estimated budget for London?",
+        "Tell me the cost for 5 days in London."
+      ],
+      "responses": [
+        "A 5-day trip to London may cost around $1200, including sightseeing and meals."
+      ]
+    },
+    {
+      "tag": "travel_budget_tokyo",
+      "patterns": [
+        "How much would a trip to Tokyo cost?",
+        "What’s the estimated budget for Tokyo?",
+        "Tell me the cost for 5 days in Tokyo."
+      ],
+      "responses": [
+        "The average budget for Tokyo is $1000 for 5 days with moderate spending."
+      ]
+    },
+    {
+      "tag": "travel_budget_bali",
+      "patterns": [
+        "How much would a trip to Bali cost?",
+        "What’s the estimated budget for Bali?",
+        "Tell me the cost for 5 days in Bali."
+      ],
+      "responses": [
+        "A 5-day trip to Bali may cost around $800, including accommodation and meals."
+      ]
+    }
+  ]
+}
